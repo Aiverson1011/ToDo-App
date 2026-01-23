@@ -1,1 +1,32 @@
-<!-- Homepage goes here -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mongo To-Do</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>To-Do List</h1>
+
+      <form id="createForm" class="row">
+        <input id="todoInput" type="text" placeholder="Add a new to-do…" autocomplete="off" />
+        <button type="submit">Add</button>
+      </form>
+
+      <section class="toolbar">
+        <button id="refreshBtn" type="button">Refresh</button>
+        <span id="count"></span>
+      </section>
+
+      <ul id="todoList" class="list"></ul>
+
+      <p class="hint">
+        Tip: click a to-do to toggle done. Use “Edit” to change text.
+      </p>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
