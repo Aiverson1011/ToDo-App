@@ -34,11 +34,11 @@ app.get("/api/todos", async (req, res) => {
 // CREATE
 app.post("/api/todos", async (req, res) => {
   try {
-    const { text } = req.body;
+    const { text, done } = req.body;
     if (!text || !text.trim()) {
       return res.status(400).json({ error: "text is required" });
     }
-    const todo = await Todo.create({ text: text.trim() });
+    const todo = await Todo.create({ text: text.trim(), done: done });
     res.status(201).json(todo);
   } catch (err) {
     res.status(500).json({ error: "Failed to create todo" });
